@@ -1,0 +1,10 @@
+Resolved 3 packages in 1.14s
+Downloading sqlalchemy (3.1MiB)
+ Downloaded sqlalchemy
+Prepared 2 packages in 1.07s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 2 packages in 7.57s
+ + greenlet==3.3.1
+ + sqlalchemy==2.0.46

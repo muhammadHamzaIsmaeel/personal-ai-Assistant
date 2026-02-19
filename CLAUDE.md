@@ -208,3 +208,12 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.13+ + watchdog (file system events), python-dotenv (env config) (001-bronze-tier-foundation)
+- Local file system (Obsidian vault as Markdown files) (001-bronze-tier-foundation)
+- Python 3.13+ (consistent with Bronze Tier) (002-silver-tier-expansion)
+- Local file system (Obsidian vault) - Markdown files with YAML frontmatter (002-silver-tier-expansion)
+
+## Recent Changes
+- 001-bronze-tier-foundation: Added Python 3.13+ + watchdog (file system events), python-dotenv (env config)
